@@ -1,0 +1,5 @@
+openwebui_backups/
+*.tar.gz
+*.db
+.env
+
