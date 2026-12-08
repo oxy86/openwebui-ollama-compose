@@ -8,7 +8,9 @@ services:
       - OLLAMA_BASE_URL=http://127.0.0.1:11434
     volumes:
       - ollama-webui_webui-data:/app/backend/data
-    runtime: nvidia
+    # Ollama runs on the host, so this container does not need the GPU.
+    # If it does, install the NVIDIA Container Toolkit and use "runtime: nvidia".
+    runtime: runc
 
 volumes:
   ollama-webui_webui-data:
